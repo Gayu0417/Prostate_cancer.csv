@@ -1,0 +1,31 @@
+Original Data Loaded: (100, 10)
+After Cleaning: (100, 10)
+C:\Users\acer\Downloads\Prostate_Cancer\main.py:16: Pandas4Warning: For backward compatibility, 'str' dtypes are included by select_dtypes when 'object' dtype is specified. This behavior is deprecated and will be removed in a future version. Explicitly pass 'str' to `include` to select them, or to `exclude` to remove them and silence this warning.
+See https://pandas.pydata.org/docs/user_guide/migration-3-strings.html#string-migration-select-dtypes for details on how to write code that works with pandas 2 and 3.
+  for c in df.select_dtypes(include='object'): # Convert String → Number
+After Encoding:    id  diagnosis_result  radius  texture  perimeter  area  smoothness  compactness  symmetry  fractal_dimension
+0   1                 1      23       12        151   954       0.143        0.278     0.242              0.079
+1   2                 0       9       13        133  1326       0.143        0.079     0.181              0.057
+2   3                 1      21       27        130  1203       0.125        0.160     0.207              0.060
+3   4                 1      14       16         78   386       0.070        0.284     0.260              0.097
+4   5                 1       9       19        135  1297       0.141        0.133     0.181              0.059
+co-relations:
+ id                   0.164946
+diagnosis_result     0.008180
+radius               0.029120
+texture              0.139157
+perimeter            0.195434
+area                 0.274344
+smoothness           0.369580
+compactness          0.647953
+symmetry             0.568608
+fractal_dimension    1.000000
+Name: fractal_dimension, dtype: float64
+Selected Features: ['id', 'texture', 'perimeter', 'area', 'smoothness', 'compactness', 'symmetry']
+R2 Score: 0.13115371782405016
+Mean Squared Error: 4.549279133473274e-05
+Cancer_model.pkl file created successfully!
+PS C:\Users\acer\Downloads\Prostate_Cancer>
+PS C:\Users\acer\Downloads\Prostate_Cancer> 
+
+
