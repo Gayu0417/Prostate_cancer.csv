@@ -25,7 +25,3 @@ Selected Features: ['id', 'texture', 'perimeter', 'area', 'smoothness', 'compact
 R2 Score: 0.13115371782405016
 Mean Squared Error: 4.549279133473274e-05
 Cancer_model.pkl file created successfully!
-PS C:\Users\acer\Downloads\Prostate_Cancer>
-PS C:\Users\acer\Downloads\Prostate_Cancer> 
-
-
